@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Gradle: eu.agno3.jcifs:jcifs-ng:2.1.10" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="eu.agno3.jcifs" artifactId="jcifs-ng" version="2.1.10" baseVersion="2.1.10" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/eu.agno3.jcifs/jcifs-ng/2.1.10/94b4c0b173540ae98c379ea278713665fd8ab3eb/jcifs-ng-2.1.10.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/eu.agno3.jcifs/jcifs-ng/2.1.10/f8886983082dddcb6ea8836ee8a575071f0a64e4/jcifs-ng-2.1.10-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/eu.agno3.jcifs/jcifs-ng/2.1.10/9227d67ac772797d6ea48923337b88f31e3ccb95/jcifs-ng-2.1.10-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

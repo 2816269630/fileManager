@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.arch.core:core-testing:2.2.0@aar" external-system-id="GRADLE">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/a7b84ac27903380c91f2d56cf3993af8/transformed/core-testing-2.2.0/res" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/a7b84ac27903380c91f2d56cf3993af8/transformed/core-testing-2.2.0/AndroidManifest.xml" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/a7b84ac27903380c91f2d56cf3993af8/transformed/core-testing-2.2.0/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/androidx.arch.core/core-testing/2.2.0/3e62766aa73bfefb3f504249858f213a02174452/core-testing-2.2.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

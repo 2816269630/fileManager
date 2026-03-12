@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="Gradle: com.mikepenz:fastadapter:3.2.7@aar" external-system-id="GRADLE">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/24ab111fdeb6ef121cb23eb9502379bc/transformed/jetified-fastadapter-3.2.7/res" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/24ab111fdeb6ef121cb23eb9502379bc/transformed/jetified-fastadapter-3.2.7/AndroidManifest.xml" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/24ab111fdeb6ef121cb23eb9502379bc/transformed/jetified-fastadapter-3.2.7/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

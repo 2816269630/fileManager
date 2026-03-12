@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Gradle: org.robolectric:shadows-httpclient:4.9" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.robolectric" artifactId="shadows-httpclient" version="4.9" baseVersion="4.9" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.robolectric/shadows-httpclient/4.9/a293e0caaae31bc691eacebd4b744de9bdd89fed/shadows-httpclient-4.9.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.robolectric/shadows-httpclient/4.9/59a44530088d778853132c3659b81803074dc077/shadows-httpclient-4.9-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.robolectric/shadows-httpclient/4.9/1b2e38a6c7e730efc9e182eacd62972845d7e1df/shadows-httpclient-4.9-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

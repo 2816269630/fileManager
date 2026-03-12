@@ -1,0 +1,16 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.fragment:fragment:1.5.6@aar" external-system-id="GRADLE">
+    <ANNOTATIONS>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/e1a2066bb97ef43bdeb6a5f80322940b/transformed/fragment-1.5.6/annotations.zip!/" />
+    </ANNOTATIONS>
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/e1a2066bb97ef43bdeb6a5f80322940b/transformed/fragment-1.5.6/jars/classes.jar!/" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/e1a2066bb97ef43bdeb6a5f80322940b/transformed/fragment-1.5.6/AndroidManifest.xml" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/e1a2066bb97ef43bdeb6a5f80322940b/transformed/fragment-1.5.6/res" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/androidx.fragment/fragment/1.5.6/890536707fb0cfa6b2da06544838a9f25029dfa0/fragment-1.5.6-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

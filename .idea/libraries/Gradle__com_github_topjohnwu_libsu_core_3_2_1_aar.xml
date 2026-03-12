@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: com.github.topjohnwu.libsu:core:3.2.1@aar" external-system-id="GRADLE">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/077a07cab55cb01fcd669aea4f74dfcd/transformed/jetified-core-3.2.1/jars/classes.jar!/" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/077a07cab55cb01fcd669aea4f74dfcd/transformed/jetified-core-3.2.1/AndroidManifest.xml" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/com.github.topjohnwu.libsu/core/3.2.1/d198409e64edd523ea632a9117d776c500c10d4f/core-3.2.1-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

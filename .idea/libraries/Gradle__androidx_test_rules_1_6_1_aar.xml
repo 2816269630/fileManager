@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.test:rules:1.6.1@aar" external-system-id="GRADLE">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/ba18809a501b775ec645c6d23b0463de/transformed/rules-1.6.1/AndroidManifest.xml" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/ba18809a501b775ec645c6d23b0463de/transformed/rules-1.6.1/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/androidx.test/rules/1.6.1/26657609ab24b0bafa1d87c0078f5a37a73b826/rules-1.6.1-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

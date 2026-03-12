@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.test:monitor:1.7.2@aar" external-system-id="GRADLE">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/7280dd2bf329a8f121c47882c59a8d6c/transformed/monitor-1.7.2/AndroidManifest.xml" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/7280dd2bf329a8f121c47882c59a8d6c/transformed/monitor-1.7.2/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/androidx.test/monitor/1.7.2/da19656b15073e15727e8a4e6f0e42082b0529f0/monitor-1.7.2-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

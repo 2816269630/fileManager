@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Gradle: org.robolectric:resources:4.9" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.robolectric" artifactId="resources" version="4.9" baseVersion="4.9" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.robolectric/resources/4.9/18388d81fc12e78501f2e48972747a61c249590b/resources-4.9.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.robolectric/resources/4.9/7a8daebabfad945b4c090440e10c1753218b7c5f/resources-4.9-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.robolectric/resources/4.9/e058032489fe6f8fba56d8598368241c25481f8f/resources-4.9-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

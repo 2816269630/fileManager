@@ -1,0 +1,285 @@
+Index: app/build.gradle
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>apply plugin: 'com.android.application'\r\napply plugin: 'kotlin-android'\r\napply plugin: 'kotlin-kapt'\r\napply plugin: 'kotlin-parcelize'\r\napply plugin: \"com.mxalbert.gradle.jacoco-android\"\r\napply plugin: \"com.starter.easylauncher\"\r\napply plugin: 'com.google.devtools.ksp'\r\n\r\nandroid {\r\n    namespace \"com.amaze.filemanager\"\r\n    compileSdk libs.versions.compileSdk.get().toInteger()\r\n    packagingOptions {\r\n        resources {\r\n            excludes += ['proguard-project.txt', 'project.properties', 'META-INF/LICENSE.txt', 'META-INF/LICENSE', 'META-INF/NOTICE.txt', 'META-INF/NOTICE', 'META-INF/DEPENDENCIES.txt', 'META-INF/DEPENDENCIES', 'META-INF/versions/9/OSGI-INF/MANIFEST.MF']\r\n        }\r\n    }\r\n\r\n    defaultConfig {\r\n        applicationId \"com.amaze.filemanager\"\r\n        minSdkVersion libs.versions.minSdk.get().toInteger()\r\n        targetSdkVersion libs.versions.targetSdk.get().toInteger()\r\n        versionCode 121\r\n        versionName \"3.10\"\r\n        multiDexEnabled true\r\n\r\n        vectorDrawables.useSupportLibrary = true\r\n        testInstrumentationRunner \"androidx.test.runner.AndroidJUnitRunner\"\r\n\r\n        javaCompileOptions {\r\n            annotationProcessorOptions {\r\n                arguments += [\"room.schemaLocation\"  : \"$projectDir/src/test/resources/schemas\".toString(),\r\n                              \"room.incremental\"     : \"true\",\r\n                              \"room.expandProjection\": \"true\"]\r\n            }\r\n        }\r\n    }\r\n\r\n    signingConfigs {\r\n        release\r\n        config\r\n    }\r\n\r\n    buildTypes {\r\n        debug {\r\n            applicationIdSuffix \".debug\"\r\n            minifyEnabled false\r\n            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard.cfg'\r\n            testProguardFile 'tests-proguard.cfg'\r\n            buildConfigField \"String\", \"CRYPTO_IV\", \"\\\"LxbHiJhhUXcj\\\"\"\r\n            buildConfigField \"String\", \"FTP_SERVER_KEYSTORE_PASSWORD\", \"\\\"vishal007\\\"\"\r\n            debuggable true //For \"debug\" banner on icon\r\n            enableUnitTestCoverage true\r\n        }\r\n\r\n        release {\r\n            signingConfig signingConfigs.release\r\n\r\n            minifyEnabled true\r\n            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard.cfg'\r\n            buildConfigField \"String\", \"CRYPTO_IV\", \"\\\"LxbHiJhhUXcj\\\"\"\r\n            buildConfigField \"String\", \"FTP_SERVER_KEYSTORE_PASSWORD\", \"\\\"vishal007\\\"\"\r\n        }\r\n    }\r\n\r\n    buildFeatures {\r\n        viewBinding true\r\n        buildConfig true\r\n    }\r\n\r\n    flavorDimensions = ['static']\r\n\r\n    productFlavors {\r\n        fdroid {\r\n            dimension 'static'\r\n            buildConfigField \"boolean\", \"IS_VERSION_FDROID\", \"true\"\r\n        }\r\n\r\n        play {\r\n            dimension 'static'\r\n            buildConfigField \"boolean\", \"IS_VERSION_FDROID\", \"false\"\r\n            signingConfig signingConfigs.config\r\n        }\r\n    }\r\n\r\n    dependenciesInfo {\r\n        // Disables dependency metadata when building APKs.\r\n        includeInApk = false\r\n        // Disables dependency metadata when building Android App Bundles.\r\n        includeInBundle = false\r\n    }\r\n\r\n    sourceSets {\r\n        test.java.srcDirs += '../testShared/src/test/java'\r\n    }\r\n\r\n    compileOptions {\r\n        sourceCompatibility JavaVersion.VERSION_17\r\n        targetCompatibility JavaVersion.VERSION_17\r\n    }\r\n\r\n    kotlinOptions {\r\n        jvmTarget = '17'\r\n    }\r\n\r\n    testOptions {\r\n        unitTests {\r\n            includeAndroidResources = true\r\n            returnDefaultValues = true\r\n        }\r\n\r\n    }\r\n    lint {\r\n        abortOnError false\r\n    }\r\n}\r\n\r\ndependencies {\r\n\r\n    modules {\r\n        module(\"org.bouncycastle:bcprov-jdk15on\") {\r\n            replacedBy(\"org.bouncycastle:bcprov-jdk18on\")\r\n        }\r\n        module(\"org.bouncycastle:bcpkix-jdk15on\") {\r\n            replacedBy(\"org.bouncycastle:bcpkix-jdk18on\")\r\n        }\r\n        module(\"org.bouncycastle:bcprov-jdk15to18\") {\r\n            replacedBy(\"org.bouncycastle:bcprov-jdk18on\")\r\n        }\r\n        module(\"org.bouncycastle:bcpkix-jdk15to18\") {\r\n            replacedBy(\"org.bouncycastle:bcpkix-jdk18on\")\r\n        }\r\n    }\r\n\r\n    implementation fileTree(include: ['*.jar'], dir: 'libs')\r\n    implementation libs.systembarTint\r\n\r\n    implementation libs.androidX.vectordrawable.animated\r\n    implementation libs.androidX.legacySupportV13\r\n    implementation libs.androidX.material\r\n    implementation libs.androidX.fragment\r\n    implementation libs.androidX.appcompat\r\n    implementation libs.androidX.preference\r\n    implementation libs.androidX.core\r\n    implementation libs.androidX.palette\r\n    implementation libs.androidX.cardview\r\n    implementation libs.androidX.constraintLayout\r\n    implementation libs.androidX.multidex //Multiple dex files\r\n    implementation libs.androidX.biometric\r\n    implementation libs.room.runtime\r\n    implementation libs.room.rxjava2\r\n\r\n    ksp libs.room.compiler\r\n    ksp libs.androidX.annotation\r\n\r\n    //For tests\r\n    testImplementation libs.junit//tests the app logic\r\n    testImplementation libs.robolectric//tests android interaction\r\n    testImplementation libs.robolectric.shadows.httpclient//tests android interaction\r\n    testImplementation libs.androidX.test.core\r\n    testImplementation libs.androidX.test.runner\r\n    testImplementation libs.androidX.test.rules\r\n    testImplementation libs.androidX.test.ext.junit\r\n    testImplementation libs.androidX.fragment.testing\r\n    testImplementation libs.mockito.core\r\n    testImplementation libs.mockito.inline\r\n    testImplementation libs.mockito.kotlin\r\n    testImplementation libs.apache.sshd\r\n    testImplementation libs.awaitility\r\n    testImplementation libs.jsoup\r\n    testImplementation libs.room.migration\r\n    testImplementation libs.mockk\r\n    testImplementation libs.kotlin.coroutine.test\r\n    testImplementation libs.androidX.core.testing\r\n    kspTest libs.auto.service\r\n    testImplementation 'ch.qos.logback:logback-classic:1.4.14'\r\n\r\n    androidTestImplementation libs.junit //tests the app logic\r\n    androidTestImplementation libs.androidX.test.expresso\r\n    androidTestImplementation libs.androidX.test.core\r\n    androidTestImplementation libs.androidX.test.runner\r\n    androidTestImplementation libs.androidX.test.rules\r\n    androidTestImplementation libs.androidX.test.ext.junit\r\n    androidTestImplementation libs.androidX.test.uiautomator\r\n    androidTestImplementation libs.androidX.fragment.testing\r\n    androidTestImplementation libs.commons.net\r\n    androidTestImplementation libs.awaitility\r\n\r\n    //Detect memory leaks\r\n    debugImplementation libs.leakcanary.android\r\n\r\n    implementation libs.commons.compress\r\n\r\n    implementation libs.materialdialogs.core\r\n    implementation libs.materialdialogs.commons\r\n\r\n    implementation libs.apache.mina.core\r\n    implementation libs.apache.ftpserver.ftplet.api\r\n    implementation libs.apache.ftpserver.core\r\n\r\n    implementation libs.eventbus\r\n\r\n    implementation libs.libsu.core\r\n    implementation libs.libsu.io\r\n\r\n    playImplementation libs.cloudrail.si.android\r\n    playImplementation libs.junrar\r\n    playImplementation libs.google.play.billing\r\n\r\n    implementation libs.mpAndroidChart//Nice charts and graphs\r\n\r\n    implementation libs.concurrent.trees//Concurrent tries\r\n\r\n    //SFTP\r\n    implementation libs.sshj\r\n    //smb\r\n    implementation libs.jcifs.ng\r\n    //FTP\r\n    implementation libs.commons.net\r\n    //OkHttp\r\n    implementation libs.okhttp\r\n\r\n    implementation libs.bcpkix.jdk18on\r\n    implementation libs.bcprov.jdk18on\r\n\r\n    //Glide: loads icons seemlessly\r\n    implementation libs.glide\r\n    implementation (libs.glide.recyclerView) {\r\n        // Excludes the support library because it's already included by Glide.\r\n        transitive = false\r\n    }\r\n    ksp libs.glide.ksp\r\n\r\n    implementation libs.speedDial\r\n\r\n    //Simple library show\r\n    implementation(libs.aboutLibraries) {\r\n        transitive = true\r\n    }\r\n\r\n    //zip4j: support password-protected zips\r\n    implementation libs.zip4j\r\n\r\n    implementation libs.xz\r\n\r\n    implementation libs.rxandroid\r\n    // Because RxAndroid releases are few and far between, it is recommended you also\r\n    // explicitly depend on RxJava's latest version for bug fixes and new features.\r\n    // (see https://github.com/ReactiveX/RxJava/releases for latest 3.x.x version)\r\n    implementation libs.rxjava\r\n\r\n    implementation project(':commons_compress_7z')\r\n    implementation project(':file_operations')\r\n    implementation project(':portscanner')\r\n\r\n    implementation libs.kotlin.stdlib.jdk8\r\n    implementation libs.acra.core\r\n    implementation libs.slf4j.api\r\n    implementation libs.logback.android\r\n    testImplementation libs.logback.classic\r\n\r\n    implementation libs.gson\r\n    implementation libs.amaze.trashBin\r\n    // 生物认证相关\r\n    implementation \"androidx.biometric:biometric:1.1.0\"\r\n    // JSON解析（存储元数据）\r\n    implementation \"com.google.code.gson:gson:2.10.1\"\r\n    implementation 'at.favre.lib:hkdf:1.1.0'\r\n\r\n    //实现KDF,将主密钥加工为多个不同的、安全的子密钥\r\n    implementation 'org.bouncycastle:bcprov-jdk15on:1.70'\r\n}\r\n\r\nkotlin {\r\n    jvmToolchain(17)\r\n}\r\n\r\nconfigurations.configureEach {\r\n    resolutionStrategy {\r\n        dependencySubstitution {\r\n            substitute module(\"commons-logging:commons-logging-api:1.1\") using module(\"commons-logging:commons-logging:1.1.1\")\r\n            substitute module(\"com.android.support:support-annotations:27.1.1\") using module(\"com.android.support:support-annotations:27.0.2\")\r\n            // These two lines are added to prevent possible class clashes between awaitility (which uses hamcrest 2.1) and junit (which uses hamcrest 1.3).\r\n            substitute module('org.hamcrest:hamcrest-core:1.3') using module(\"org.hamcrest:hamcrest:2.1\")\r\n            substitute module('org.hamcrest:hamcrest-library:1.3') using module(\"org.hamcrest:hamcrest:2.1\")\r\n        }\r\n    }\r\n}\r\n\r\nconfigurations.testImplementation {\r\n    exclude module: 'logback-android'\r\n}\r\n\r\ntasks.register('supportOldLangCodes')\r\n\r\n[['id', 'in'], ['yi', 'ji'], ['he', 'iw']].forEach { sourceCode, destinationCode ->\r\n    def copyTask = tasks.create('copyStrings' + sourceCode + 'Into' + destinationCode, Copy) {\r\n        description('copying values-' + sourceCode + ' strings into values-' + destinationCode)\r\n        from('src/main/res/values-' + sourceCode)\r\n        into('src/main/res/values-' + destinationCode)\r\n        include('strings.xml')\r\n    }\r\n    supportOldLangCodes.dependsOn copyTask\r\n    rootProject.tasks.named('spotlessJava').configure { dependsOn copyTask }\r\n    rootProject.tasks.named('spotlessKotlin').configure { dependsOn copyTask }\r\n}\r\n\r\nproject.afterEvaluate {\r\n    preBuild.dependsOn supportOldLangCodes\r\n}\r\n\r\nclean.dependsOn supportOldLangCodes\r\nclean.mustRunAfter supportOldLangCodes\r\n\r\njacoco {\r\n    toolVersion = libs.versions.jacoco.get()\r\n}\r\n\r\ntasks.withType(Test).configureEach {\r\n    jacoco.includeNoLocationClasses = true\r\n    jacoco.excludes = ['jdk.internal.*']\r\n}\r\n\r\nProperties props = new Properties()\r\ndef propFile = new File('signing.properties')\r\n\r\nif (propFile.canRead()) {\r\n    props.load(new FileInputStream(propFile))\r\n\r\n    if (props != null &&\r\n            props.containsKey('STORE_FILE') &&\r\n            props.containsKey('STORE_PASSWORD') &&\r\n            props.containsKey('KEY_ALIAS') &&\r\n            props.containsKey('KEY_PASSWORD')) {\r\n        android.signingConfigs.release.storeFile = file(props['STORE_FILE'])\r\n        android.signingConfigs.release.storePassword = props['STORE_PASSWORD']\r\n        android.signingConfigs.release.keyAlias = props['KEY_ALIAS']\r\n        android.signingConfigs.release.keyPassword = props['KEY_PASSWORD']\r\n    } else {\r\n        println 'signing.properties found but some entries are missing'\r\n        android.buildTypes.release.signingConfig = null\r\n    }\r\n} else {\r\n    println 'signing.properties not found'\r\n    android.buildTypes.release.signingConfig = null\r\n}\r\nrepositories {\r\n    google()\r\n    mavenCentral()\r\n    maven { url \"https://jitpack.io\" }\r\n    maven { url \"https://jcenter.bintray.com\" }\r\n}\r\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/app/build.gradle b/app/build.gradle
+--- a/app/build.gradle	(revision a1c8673a7c36fe9782f5fc3e520bad806279e2aa)
++++ b/app/build.gradle	(date 1772968760496)
+@@ -116,6 +116,7 @@
+ 
+ dependencies {
+ 
++    implementation libs.remote.creation.core
+     modules {
+         module("org.bouncycastle:bcprov-jdk15on") {
+             replacedBy("org.bouncycastle:bcprov-jdk18on")
+@@ -268,6 +269,7 @@
+ 
+     //实现KDF,将主密钥加工为多个不同的、安全的子密钥
+     implementation 'org.bouncycastle:bcprov-jdk15on:1.70'
++    implementation "org.jetbrains.kotlin:kotlin-test:1.9.25"
+ }
+ 
+ kotlin {
+Index: app/src/androidTest/java/com/amaze/filemanager/privacy/PrivacySpaceManagerTest.kt
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>package com.amaze.filemanager.privacy\r\n\r\nimport android.content.Context\r\nimport android.os.Build\r\nimport androidx.test.core.app.ApplicationProvider\r\nimport androidx.test.ext.junit.runners.AndroidJUnit4\r\nimport com.amaze.filemanager.utils.newadd.EncryptionUtils\r\nimport com.amaze.filemanager.utils.newadd.SecureDeleteUtils\r\nimport com.amaze.filemanager.utils.newadd.SecurityKeyManager\r\nimport org.junit.Assert.*\r\nimport org.junit.Before\r\nimport org.junit.Test\r\nimport org.junit.runner.RunWith\r\nimport java.io.File\r\nimport java.io.FileOutputStream\r\nimport java.security.SecureRandom\r\nimport javax.crypto.SecretKey\r\n\r\n/**\r\n * PrivacySpaceManager 集成测试（依赖Android系统环境，需真机/模拟器运行）\r\n * 核心测试点：隐私空间创建、文件移入/移出、元数据加密\r\n */\r\n@RunWith(AndroidJUnit4::class)\r\nclass PrivacySpaceManagerTest {\r\n    // 测试上下文（Application上下文，避免Activity依赖）\r\n    private val context: Context = ApplicationProvider.getApplicationContext()\r\n    // 被测实例\r\n    private lateinit var privacySpaceManager: PrivacySpaceManager\r\n    // 测试用临时文件（文本文件，高敏感）\r\n    private lateinit var testFile: File\r\n    // 测试用移出目标目录\r\n    private lateinit var targetDir: File\r\n\r\n    /**\r\n     * 测试前初始化：创建临时文件、初始化管理器\r\n     */\r\n    @Before\r\n    fun setUp() {\r\n        // 1. 初始化PrivacySpaceManager\r\n        privacySpaceManager = PrivacySpaceManager.getInstance(context)\r\n\r\n        // 2. 创建测试临时文件（写入测试内容）\r\n        testFile = File(context.cacheDir, \"test_privacy_file.txt\")\r\n        FileOutputStream(testFile).use { os ->\r\n            os.write(\"Amaze隐私空间测试内容\".toByteArray())\r\n        }\r\n\r\n        // 3. 创建移出目标目录（应用缓存目录）\r\n        targetDir = File(context.cacheDir, \"privacy_out_test\")\r\n        if (!targetDir.exists()) targetDir.mkdirs()\r\n\r\n        // 可选：测试前清空旧隐私空间（避免干扰）\r\n        if (privacySpaceManager.isPrivacySpaceCreated()) {\r\n            // 此处可扩展：清空隐私空间文件（需先解密）\r\n        }\r\n    }\r\n\r\n    /**\r\n     * 测试1：创建隐私空间\r\n     * 验证点：\r\n     * 1. 首次调用createPrivacySpace返回true；\r\n     * 2. isPrivacySpaceCreated返回true；\r\n     * 3. 元数据加密文件生成。\r\n     */\r\n    @Test\r\n    fun createPrivacySpace_ShouldSucceed() {\r\n        // 跳过低于API 23的设备\r\n        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) return\r\n\r\n        // 步骤1：调用创建隐私空间（会触发生物/设备认证，需手动完成）\r\n        val createResult = privacySpaceManager.createPrivacySpace()\r\n\r\n        // 验证1：创建结果为true\r\n        assertTrue(\"隐私空间创建失败\", createResult)\r\n\r\n        // 验证2：isPrivacySpaceCreated返回true\r\n        assertTrue(\"隐私空间创建后，存在性检查应为true\", privacySpaceManager.isPrivacySpaceCreated())\r\n\r\n        // 验证3：元数据加密文件存在\r\n        val metadataFile = File(context.filesDir, \"privacy_space/metadata.enc\")\r\n        assertTrue(\"元数据加密文件未生成\", metadataFile.exists())\r\n    }\r\n\r\n    /**\r\n     * 测试2：文件移入隐私空间\r\n     * 前提：已创建隐私空间（依赖测试1）\r\n     * 验证点：\r\n     * 1. 移入方法返回true；\r\n     * 2. 原文件被安全删除；\r\n     * 3. 隐私空间内生成加密文件；\r\n     * 4. 文件列表能查到原文件名。\r\n     */\r\n    @Test\r\n    fun moveToPrivacySpace_ShouldEncryptAndDeleteSource() {\r\n        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) return\r\n\r\n        // 前置：确保隐私空间已创建\r\n        if (!privacySpaceManager.isPrivacySpaceCreated()) {\r\n            privacySpaceManager.createPrivacySpace()\r\n        }\r\n\r\n        // 步骤1：记录原文件是否存在\r\n        val sourceFileExistsBefore = testFile.exists()\r\n        assertTrue(\"测试文件未创建\", sourceFileExistsBefore)\r\n\r\n        // 步骤2：调用移入方法\r\n        val moveResult = privacySpaceManager.moveToPrivacySpace(testFile)\r\n\r\n        // 验证1：移入结果为true\r\n        assertTrue(\"文件移入隐私空间失败\", moveResult)\r\n\r\n        // 验证2：原文件被安全删除\r\n        assertFalse(\"原文件未被安全删除\", testFile.exists())\r\n\r\n        // 验证3：隐私空间内有加密文件（至少1个）\r\n        val privacySpaceDir = File(context.filesDir, \"privacy_space\")\r\n        val encryptedFiles = privacySpaceDir.listFiles()?.filter { it.name != \"metadata.enc\" }\r\n        assertNotNull(\"隐私空间内无加密文件\", encryptedFiles)\r\n        assertTrue(\"加密文件数量应为1\", encryptedFiles?.size == 1)\r\n\r\n        // 验证4：文件列表能查到原文件名\r\n        val fileList = privacySpaceManager.getPrivacySpaceFileList()\r\n        assertTrue(\"文件列表中未找到测试文件名\", fileList.contains(testFile.name))\r\n    }\r\n\r\n    /**\r\n     * 测试3：文件移出隐私空间\r\n     * 前提：文件已移入隐私空间（依赖测试2）\r\n     * 验证点：\r\n     * 1. 移出方法返回true；\r\n     * 2. 目标目录生成解密后的文件；\r\n     * 3. 隐私空间内的加密文件被删除；\r\n     * 4. 解密后的文件内容与原文件一致。\r\n     */\r\n    @Test\r\n    fun moveOutFromPrivacySpace_ShouldDecryptAndRecoverFile() {\r\n        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) return\r\n\r\n        // 前置1：确保隐私空间已创建+文件已移入\r\n        if (!privacySpaceManager.isPrivacySpaceCreated()) {\r\n            privacySpaceManager.createPrivacySpace()\r\n        }\r\n        if (testFile.exists()) {\r\n            privacySpaceManager.moveToPrivacySpace(testFile)\r\n        }\r\n\r\n        // 前置2：获取隐私空间内的加密文件名\r\n        val privacySpaceDir = File(context.filesDir, \"privacy_space\")\r\n        val encryptedFileName = privacySpaceDir.listFiles()\r\n            ?.firstOrNull { it.name != \"metadata.enc\" }\r\n            ?.name ?: fail(\"隐私空间内无加密文件，无法测试移出\")\r\n\r\n        // 步骤1：调用移出方法\r\n        val moveOutResult = privacySpaceManager.moveOutFromPrivacySpace(encryptedFileName as String, targetDir)\r\n\r\n        // 验证1：移出结果为true\r\n        assertTrue(\"文件移出隐私空间失败\", moveOutResult)\r\n\r\n        // 验证2：目标目录生成解密后的文件\r\n        val recoveredFile = File(targetDir, testFile.name)\r\n        assertTrue(\"解密后的文件未生成\", recoveredFile.exists())\r\n\r\n        // 验证3：隐私空间内的加密文件被删除\r\n        val encryptedFile = File(privacySpaceDir, encryptedFileName)\r\n        assertFalse(\"隐私空间内的加密文件未被删除\", encryptedFile.exists())\r\n\r\n        // 验证4：文件内容与原内容一致\r\n        val recoveredContent = recoveredFile.readText()\r\n        assertEquals(\"解密后的文件内容与原内容不一致\", \"Amaze隐私空间测试内容\", recoveredContent)\r\n    }\r\n\r\n    /**\r\n     * 测试4：元数据加密存储验证\r\n     * 验证点：元数据文件无法直接读取，必须用密钥解密\r\n     */\r\n    @Test\r\n    fun metadataFile_ShouldBeEncrypted() {\r\n        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) return\r\n\r\n        // 前置：创建隐私空间\r\n        if (!privacySpaceManager.isPrivacySpaceCreated()) {\r\n            privacySpaceManager.createPrivacySpace()\r\n        }\r\n\r\n        // 步骤1：尝试直接读取元数据文件（应为乱码/无法解析）\r\n        val metadataFile = File(context.filesDir, \"privacy_space/metadata.enc\")\r\n        val rawMetadata = try {\r\n            metadataFile.readText()\r\n        } catch (e: Exception) {\r\n            \"\" // 加密文件直接读取会抛异常，正常\r\n        }\r\n        assertFalse(\"元数据文件未加密，可直接读取\", rawMetadata.contains(\"spaceId\"))\r\n\r\n        // 步骤2：用密钥解密元数据（验证能正确解析）\r\n        val masterKey = SecurityKeyManager.INSTANCE.getMasterKey()\r\n        val metadata = privacySpaceManager.loadEncryptedMetadata(masterKey)\r\n        assertNotNull(\"元数据解密失败\", metadata.spaceId)\r\n        assertTrue(\"元数据spaceId不为空\", metadata.spaceId.isNotEmpty())\r\n    }\r\n\r\n    /**\r\n     * 测试后清理：删除临时文件和目录\r\n     */\r\n    @org.junit.After\r\n    fun tearDown() {\r\n        // 删除测试文件\r\n        if (testFile.exists()) SecureDeleteUtils.secureDelete(testFile)\r\n        // 删除移出目标目录\r\n        targetDir.listFiles()?.forEach { it.delete() }\r\n        targetDir.delete()\r\n    }\r\n}
+===================================================================
+diff --git a/app/src/androidTest/java/com/amaze/filemanager/privacy/PrivacySpaceManagerTest.kt b/app/src/androidTest/java/com/amaze/filemanager/privacy/PrivacySpaceManagerTest.kt
+--- a/app/src/androidTest/java/com/amaze/filemanager/privacy/PrivacySpaceManagerTest.kt	(revision a1c8673a7c36fe9782f5fc3e520bad806279e2aa)
++++ b/app/src/androidTest/java/com/amaze/filemanager/privacy/PrivacySpaceManagerTest.kt	(date 1773025014321)
+@@ -4,7 +4,6 @@
+ import android.os.Build
+ import androidx.test.core.app.ApplicationProvider
+ import androidx.test.ext.junit.runners.AndroidJUnit4
+-import com.amaze.filemanager.utils.newadd.EncryptionUtils
+ import com.amaze.filemanager.utils.newadd.SecureDeleteUtils
+ import com.amaze.filemanager.utils.newadd.SecurityKeyManager
+ import org.junit.Assert.*
+@@ -13,200 +12,75 @@
+ import org.junit.runner.RunWith
+ import java.io.File
+ import java.io.FileOutputStream
+-import java.security.SecureRandom
+-import javax.crypto.SecretKey
++import javax.crypto.BadPaddingException
+ 
+-/**
+- * PrivacySpaceManager 集成测试（依赖Android系统环境，需真机/模拟器运行）
+- * 核心测试点：隐私空间创建、文件移入/移出、元数据加密
+- */
+ @RunWith(AndroidJUnit4::class)
+-class PrivacySpaceManagerTest {
+-    // 测试上下文（Application上下文，避免Activity依赖）
++class PrivacySpaceManagerExtendedTest {
+     private val context: Context = ApplicationProvider.getApplicationContext()
+-    // 被测实例
+     private lateinit var privacySpaceManager: PrivacySpaceManager
+-    // 测试用临时文件（文本文件，高敏感）
+-    private lateinit var testFile: File
+-    // 测试用移出目标目录
+-    private lateinit var targetDir: File
+ 
+-    /**
+-     * 测试前初始化：创建临时文件、初始化管理器
+-     */
+     @Before
+     fun setUp() {
+-        // 1. 初始化PrivacySpaceManager
+         privacySpaceManager = PrivacySpaceManager.getInstance(context)
+-
+-        // 2. 创建测试临时文件（写入测试内容）
+-        testFile = File(context.cacheDir, "test_privacy_file.txt")
+-        FileOutputStream(testFile).use { os ->
+-            os.write("Amaze隐私空间测试内容".toByteArray())
+-        }
+-
+-        // 3. 创建移出目标目录（应用缓存目录）
+-        targetDir = File(context.cacheDir, "privacy_out_test")
+-        if (!targetDir.exists()) targetDir.mkdirs()
+-
+-        // 可选：测试前清空旧隐私空间（避免干扰）
+-        if (privacySpaceManager.isPrivacySpaceCreated()) {
+-            // 此处可扩展：清空隐私空间文件（需先解密）
+-        }
++        // 测试前重置隐私空间（仅测试环境）
++        val privacyDir = File(context.filesDir, "privacy_space")
++        privacyDir.listFiles()?.forEach { it.delete() }
++        privacyDir.delete()
+     }
+ 
+     /**
+-     * 测试1：创建隐私空间
+-     * 验证点：
+-     * 1. 首次调用createPrivacySpace返回true；
+-     * 2. isPrivacySpaceCreated返回true；
+-     * 3. 元数据加密文件生成。
++     * 测试：生物认证失败时创建隐私空间
+      */
+-    @Test
+-    fun createPrivacySpace_ShouldSucceed() {
+-        // 跳过低于API 23的设备
++    @Test(expected = Exception::class)
++    fun createPrivacySpace_WhenAuthFailed_ShouldReturnFalse() {
+         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) return
+-
+-        // 步骤1：调用创建隐私空间（会触发生物/设备认证，需手动完成）
+-        val createResult = privacySpaceManager.createPrivacySpace()
+-
+-        // 验证1：创建结果为true
+-        assertTrue("隐私空间创建失败", createResult)
+-
+-        // 验证2：isPrivacySpaceCreated返回true
+-        assertTrue("隐私空间创建后，存在性检查应为true", privacySpaceManager.isPrivacySpaceCreated())
+-
+-        // 验证3：元数据加密文件存在
+-        val metadataFile = File(context.filesDir, "privacy_space/metadata.enc")
+-        assertTrue("元数据加密文件未生成", metadataFile.exists())
++        // 模拟生物认证失败（SecurityKeyManager.getMasterKey()抛异常）
++        val result = privacySpaceManager.createPrivacySpace()
++        assertFalse(result)
++        assertFalse(privacySpaceManager.isPrivacySpaceCreated())
+     }
+ 
+     /**
+-     * 测试2：文件移入隐私空间
+-     * 前提：已创建隐私空间（依赖测试1）
+-     * 验证点：
+-     * 1. 移入方法返回true；
+-     * 2. 原文件被安全删除；
+-     * 3. 隐私空间内生成加密文件；
+-     * 4. 文件列表能查到原文件名。
++     * 测试：移入空文件
+      */
+     @Test
+-    fun moveToPrivacySpace_ShouldEncryptAndDeleteSource() {
++    fun moveToPrivacySpace_EmptyFile_ShouldSucceed() {
+         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) return
+-
+-        // 前置：确保隐私空间已创建
+-        if (!privacySpaceManager.isPrivacySpaceCreated()) {
+-            privacySpaceManager.createPrivacySpace()
+-        }
+-
+-        // 步骤1：记录原文件是否存在
+-        val sourceFileExistsBefore = testFile.exists()
+-        assertTrue("测试文件未创建", sourceFileExistsBefore)
+-
+-        // 步骤2：调用移入方法
+-        val moveResult = privacySpaceManager.moveToPrivacySpace(testFile)
+-
+-        // 验证1：移入结果为true
+-        assertTrue("文件移入隐私空间失败", moveResult)
+-
+-        // 验证2：原文件被安全删除
+-        assertFalse("原文件未被安全删除", testFile.exists())
+-
+-        // 验证3：隐私空间内有加密文件（至少1个）
+-        val privacySpaceDir = File(context.filesDir, "privacy_space")
+-        val encryptedFiles = privacySpaceDir.listFiles()?.filter { it.name != "metadata.enc" }
+-        assertNotNull("隐私空间内无加密文件", encryptedFiles)
+-        assertTrue("加密文件数量应为1", encryptedFiles?.size == 1)
+-
+-        // 验证4：文件列表能查到原文件名
+-        val fileList = privacySpaceManager.getPrivacySpaceFileList()
+-        assertTrue("文件列表中未找到测试文件名", fileList.contains(testFile.name))
++        // 1. 初始化隐私空间
++        privacySpaceManager.createPrivacySpace()
++        // 2. 创建空文件
++        val emptyFile = File(context.cacheDir, "empty.txt")
++        emptyFile.createNewFile()
++        // 3. 移入
++        val result = privacySpaceManager.moveToPrivacySpace(emptyFile)
++        assertTrue(result)
++        assertFalse(emptyFile.exists())
+     }
+ 
+     /**
+-     * 测试3：文件移出隐私空间
+-     * 前提：文件已移入隐私空间（依赖测试2）
+-     * 验证点：
+-     * 1. 移出方法返回true；
+-     * 2. 目标目录生成解密后的文件；
+-     * 3. 隐私空间内的加密文件被删除；
+-     * 4. 解密后的文件内容与原文件一致。
++     * 测试：错误密钥解密元数据
+      */
+-    @Test
+-    fun moveOutFromPrivacySpace_ShouldDecryptAndRecoverFile() {
++    @Test(expected = BadPaddingException::class)
++    fun loadEncryptedMetadata_WrongKey_ShouldThrowException() {
+         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) return
+-
+-        // 前置1：确保隐私空间已创建+文件已移入
+-        if (!privacySpaceManager.isPrivacySpaceCreated()) {
+-            privacySpaceManager.createPrivacySpace()
+-        }
+-        if (testFile.exists()) {
+-            privacySpaceManager.moveToPrivacySpace(testFile)
+-        }
+-
+-        // 前置2：获取隐私空间内的加密文件名
+-        val privacySpaceDir = File(context.filesDir, "privacy_space")
+-        val encryptedFileName = privacySpaceDir.listFiles()
+-            ?.firstOrNull { it.name != "metadata.enc" }
+-            ?.name ?: fail("隐私空间内无加密文件，无法测试移出")
+-
+-        // 步骤1：调用移出方法
+-        val moveOutResult = privacySpaceManager.moveOutFromPrivacySpace(encryptedFileName as String, targetDir)
+-
+-        // 验证1：移出结果为true
+-        assertTrue("文件移出隐私空间失败", moveOutResult)
+-
+-        // 验证2：目标目录生成解密后的文件
+-        val recoveredFile = File(targetDir, testFile.name)
+-        assertTrue("解密后的文件未生成", recoveredFile.exists())
+-
+-        // 验证3：隐私空间内的加密文件被删除
+-        val encryptedFile = File(privacySpaceDir, encryptedFileName)
+-        assertFalse("隐私空间内的加密文件未被删除", encryptedFile.exists())
+-
+-        // 验证4：文件内容与原内容一致
+-        val recoveredContent = recoveredFile.readText()
+-        assertEquals("解密后的文件内容与原内容不一致", "Amaze隐私空间测试内容", recoveredContent)
++        // 1. 创建隐私空间
++        privacySpaceManager.createPrivacySpace()
++        // 2. 构造错误密钥
++        val wrongKey = javax.crypto.spec.SecretKeySpec(ByteArray(32), "AES")
++        // 3. 尝试解密（预期抛异常）
++        privacySpaceManager.loadEncryptedMetadata(wrongKey)
+     }
+ 
+     /**
+-     * 测试4：元数据加密存储验证
+-     * 验证点：元数据文件无法直接读取，必须用密钥解密
++     * 测试：安全删除目录（预期失败）
+      */
+     @Test
+-    fun metadataFile_ShouldBeEncrypted() {
+-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) return
+-
+-        // 前置：创建隐私空间
+-        if (!privacySpaceManager.isPrivacySpaceCreated()) {
+-            privacySpaceManager.createPrivacySpace()
+-        }
+-
+-        // 步骤1：尝试直接读取元数据文件（应为乱码/无法解析）
+-        val metadataFile = File(context.filesDir, "privacy_space/metadata.enc")
+-        val rawMetadata = try {
+-            metadataFile.readText()
+-        } catch (e: Exception) {
+-            "" // 加密文件直接读取会抛异常，正常
+-        }
+-        assertFalse("元数据文件未加密，可直接读取", rawMetadata.contains("spaceId"))
+-
+-        // 步骤2：用密钥解密元数据（验证能正确解析）
+-        val masterKey = SecurityKeyManager.INSTANCE.getMasterKey()
+-        val metadata = privacySpaceManager.loadEncryptedMetadata(masterKey)
+-        assertNotNull("元数据解密失败", metadata.spaceId)
+-        assertTrue("元数据spaceId不为空", metadata.spaceId.isNotEmpty())
+-    }
+-
+-    /**
+-     * 测试后清理：删除临时文件和目录
+-     */
+-    @org.junit.After
+-    fun tearDown() {
+-        // 删除测试文件
+-        if (testFile.exists()) SecureDeleteUtils.secureDelete(testFile)
+-        // 删除移出目标目录
+-        targetDir.listFiles()?.forEach { it.delete() }
+-        targetDir.delete()
++    fun secureDelete_Directory_ShouldReturnFalse() {
++        val testDir = File(context.cacheDir, "test_dir")
++        testDir.mkdirs()
++        val result = SecureDeleteUtils.secureDelete(testDir)
++        assertFalse(result)
++        assertTrue(testDir.exists()) // 目录未被删除
++        testDir.delete() // 清理
+     }
+ }
+\ No newline at end of file

@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Gradle: org.robolectric:shadowapi:4.9" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.robolectric" artifactId="shadowapi" version="4.9" baseVersion="4.9" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.robolectric/shadowapi/4.9/1cc100f3bbff187c9b6e7055dc733f582cb4df64/shadowapi-4.9.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.robolectric/shadowapi/4.9/e84bb4dbfdfe63e5b4967cdb1842e9c5f637c647/shadowapi-4.9-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.robolectric/shadowapi/4.9/5bdd421a7d22505b86591db7ee09a43d00c78f25/shadowapi-4.9-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

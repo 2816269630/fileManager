@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Gradle: com.hierynomus:sshj:0.39.0" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="com.hierynomus" artifactId="sshj" version="0.39.0" baseVersion="0.39.0" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/com.hierynomus/sshj/0.39.0/8610c015df17b147b0d286ab4f7ba432d9d7d973/sshj-0.39.0.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/com.hierynomus/sshj/0.39.0/8525447f972a83b7b30603f55b80fd60089f09ce/sshj-0.39.0-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/com.hierynomus/sshj/0.39.0/e49cb019be017adcf8208681736166f882bd086f/sshj-0.39.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

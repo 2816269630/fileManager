@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Gradle: org.apache.sshd:sshd-core:1.7.0" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.apache.sshd" artifactId="sshd-core" version="1.7.0" baseVersion="1.7.0" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.apache.sshd/sshd-core/1.7.0/2e8b14f6d841b098e46bf407b6fdccab4c19fa41/sshd-core-1.7.0.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.apache.sshd/sshd-core/1.7.0/3e9a7ff80a05fd680025b533ce05897ad49ccd5c/sshd-core-1.7.0-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.apache.sshd/sshd-core/1.7.0/e66d272a29d3f5628615a0b334bb2bf01d01dff1/sshd-core-1.7.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

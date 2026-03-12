@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Gradle: org.awaitility:awaitility:3.1.6" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.awaitility" artifactId="awaitility" version="3.1.6" baseVersion="3.1.6" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.awaitility/awaitility/3.1.6/a231f367e3a8ec52e21ffa0205bf79db02e1cf3c/awaitility-3.1.6.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.awaitility/awaitility/3.1.6/92554947b0eea30b74d978046da98d7cb69afea4/awaitility-3.1.6-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.awaitility/awaitility/3.1.6/c1fc09760e47e35786cfc7e5402aba406f7b81a8/awaitility-3.1.6-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

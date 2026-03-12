@@ -1,0 +1,15 @@
+<component name="libraryTable">
+  <library name="Gradle: ch.acra:acra-core:5.12.0@aar" external-system-id="GRADLE">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/274fe75be32eade39d4eb116c5aac5ec/transformed/jetified-acra-core-5.12.0/AndroidManifest.xml" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/274fe75be32eade39d4eb116c5aac5ec/transformed/jetified-acra-core-5.12.0/res" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/274fe75be32eade39d4eb116c5aac5ec/transformed/jetified-acra-core-5.12.0/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/ch.acra/acra-core/5.12.0/7ca7b7a0c27481591191a7e8959ff9befe13e674/acra-core-5.12.0-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/ch.acra/acra-core/5.12.0/f8430c29b7de7516642bcc59ab540e16aab8e615/acra-core-5.12.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

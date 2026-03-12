@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Gradle: org.bouncycastle:bcutil-jdk18on:1.78.1" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.bouncycastle" artifactId="bcutil-jdk18on" version="1.78.1" baseVersion="1.78.1" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.bouncycastle/bcutil-jdk18on/1.78.1/5353ca39fe2f148dab9ca1d637a43d0750456254/bcutil-jdk18on-1.78.1.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.bouncycastle/bcutil-jdk18on/1.78.1/59164fa76da84d9f6042091f7b17337baa807192/bcutil-jdk18on-1.78.1-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.bouncycastle/bcutil-jdk18on/1.78.1/8d2e0747f5d806f39a602f7f91610444d88c4e2c/bcutil-jdk18on-1.78.1-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

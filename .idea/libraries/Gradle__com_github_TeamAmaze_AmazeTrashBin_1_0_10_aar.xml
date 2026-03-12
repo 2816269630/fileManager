@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: com.github.TeamAmaze:AmazeTrashBin:1.0.10@aar" external-system-id="GRADLE">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/dd446f3eb5ed8558b6da53f056174d33/transformed/jetified-AmazeTrashBin-1.0.10/jars/classes.jar!/" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/dd446f3eb5ed8558b6da53f056174d33/transformed/jetified-AmazeTrashBin-1.0.10/AndroidManifest.xml" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/com.github.TeamAmaze/AmazeTrashBin/1.0.10/837a14c0d6032f9ab467c6466bc5e799ce3ba1d9/AmazeTrashBin-1.0.10-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

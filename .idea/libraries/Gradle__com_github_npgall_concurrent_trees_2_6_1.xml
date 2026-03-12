@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Gradle: com.github.npgall:concurrent-trees:2.6.1" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="com.github.npgall" artifactId="concurrent-trees" version="2.6.1" baseVersion="2.6.1" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/com.github.npgall/concurrent-trees/2.6.1/a5cc73a8a1417e2b09bce6d804f0cfd2ecce3260/concurrent-trees-2.6.1.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/com.github.npgall/concurrent-trees/2.6.1/f86da30ad840b2dd990e84313519b5e81bf475a8/concurrent-trees-2.6.1-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/com.github.npgall/concurrent-trees/2.6.1/d90a7bdf58a40c6c0052c6d39001cc6828b1e85/concurrent-trees-2.6.1-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

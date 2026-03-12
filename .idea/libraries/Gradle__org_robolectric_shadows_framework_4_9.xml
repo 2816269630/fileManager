@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Gradle: org.robolectric:shadows-framework:4.9" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.robolectric" artifactId="shadows-framework" version="4.9" baseVersion="4.9" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.robolectric/shadows-framework/4.9/8fbebe0a9756c24302efe02be6c65ef988cca612/shadows-framework-4.9.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.robolectric/shadows-framework/4.9/a3c92297efb6ab2c48c2a9cf81a317259f8fad53/shadows-framework-4.9-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.robolectric/shadows-framework/4.9/dd30bb1057289caf2b7a2238a82d77076a3d0b6d/shadows-framework-4.9-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

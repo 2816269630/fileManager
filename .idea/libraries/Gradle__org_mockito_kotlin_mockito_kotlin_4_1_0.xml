@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Gradle: org.mockito.kotlin:mockito-kotlin:4.1.0" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.mockito.kotlin" artifactId="mockito-kotlin" version="4.1.0" baseVersion="4.1.0" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.mockito.kotlin/mockito-kotlin/4.1.0/a89352b80ae4a2e3ce15a8046a09c85645fabf89/mockito-kotlin-4.1.0.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.mockito.kotlin/mockito-kotlin/4.1.0/c0bc19def1dccb42339573dc41121a9872362fc1/mockito-kotlin-4.1.0-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.mockito.kotlin/mockito-kotlin/4.1.0/c44ec8e04c52e110060e4fbc18141cf9663ee4e4/mockito-kotlin-4.1.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

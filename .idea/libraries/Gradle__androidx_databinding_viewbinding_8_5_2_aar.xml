@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.databinding:viewbinding:8.5.2@aar" external-system-id="GRADLE">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/3cdfffbbadf2677a6b9327a51d7df1c9/transformed/jetified-viewbinding-8.5.2/AndroidManifest.xml" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/3cdfffbbadf2677a6b9327a51d7df1c9/transformed/jetified-viewbinding-8.5.2/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/androidx.databinding/viewbinding/8.5.2/523a542426a858a9cb5476e19c18371cf1a0a15d/viewbinding-8.5.2-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

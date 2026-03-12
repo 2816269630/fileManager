@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Gradle: com.github.bumptech.glide:recyclerview-integration:4.16.0@aar" external-system-id="GRADLE">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/255570f80f47ab463050ab301da0eaec/transformed/jetified-recyclerview-integration-4.16.0/jars/classes.jar!/" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/255570f80f47ab463050ab301da0eaec/transformed/jetified-recyclerview-integration-4.16.0/AndroidManifest.xml" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/com.github.bumptech.glide/recyclerview-integration/4.16.0/7386b1b7dddac40652e2309f456e611f6ef9e040/recyclerview-integration-4.16.0-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/com.github.bumptech.glide/recyclerview-integration/4.16.0/a1632fdaee3a3fc0e35c1d905ba08892d0f66b0a/recyclerview-integration-4.16.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

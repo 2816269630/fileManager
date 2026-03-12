@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Gradle: org.robolectric:nativeruntime:4.9" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.robolectric" artifactId="nativeruntime" version="4.9" baseVersion="4.9" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.robolectric/nativeruntime/4.9/2e5c099e4bc1b9f7dacb359b9b62d0b1bcc1ca7e/nativeruntime-4.9.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.robolectric/nativeruntime/4.9/9cedc622c3ce1deaae007688683a1ae1928b6101/nativeruntime-4.9-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/org.robolectric/nativeruntime/4.9/7e2f5cabb62b130886a0c3f83587e34a9c232160/nativeruntime-4.9-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

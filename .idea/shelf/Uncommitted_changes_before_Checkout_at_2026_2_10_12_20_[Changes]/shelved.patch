@@ -1,0 +1,12 @@
+Index: settings.gradle
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>include ':file_operations'\r\ninclude ':portscanner'\r\ninclude ':app', ':commons_compress_7z'\r\n
+===================================================================
+diff --git a/settings.gradle b/settings.gradle
+--- a/settings.gradle	(revision 780a5a203da897c77cdfe4c20b9563a42cffc382)
++++ b/settings.gradle	(date 1770635159222)
+@@ -1,3 +1,2 @@
+ include ':file_operations'
+-include ':portscanner'
+ include ':app', ':commons_compress_7z'
