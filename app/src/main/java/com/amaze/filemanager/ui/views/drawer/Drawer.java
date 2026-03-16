@@ -517,10 +517,27 @@ public class Drawer implements NavigationView.OnNavigationItemSelectedListener {
       }
     }
 
+    // 隐私空间入口
     addNewItem(
         menu,
         LASTGROUP,
         order++,
+        "隐私空间",
+        new MenuMetadata(
+            () -> {
+              Intent privacyIntent = new Intent(mainActivity,
+                  com.amaze.filemanager.ui.activities.PrivacySpaceActivity.class);
+              mainActivity.startActivity(privacyIntent);
+            }),
+      
+        R.drawable.ic_baseline_lock_white_24,  // 锁图标
+        null);
+
+    addNewItem(
+        menu,
+        LASTGROUP,
+        order++,
+
         R.string.ftp,
         new MenuMetadata(
             () -> {

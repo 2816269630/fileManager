@@ -1,10 +1,10 @@
 package com.amaze.filemanager.privacy.security
 
 import android.content.Context
+import android.content.SharedPreferences
 import android.util.Log
 import androidx.security.crypto.EncryptedSharedPreferences
 import androidx.security.crypto.MasterKey
-import java.util.*
 
 /**
  * 隐私空间会话管理器
@@ -24,22 +24,23 @@ class SessionManager(context: Context) {
         const val EXTRA_VALIDITY_WINDOW_MILLIS = 5 * 60 * 1000L // 5分钟额外有效期
     }
     
-    private val encryptedPrefs: EncryptedSharedPreferences = try {
-        val masterKey = MasterKey.Builder(context)
-            .setKeyScheme(MasterKey.KeyScheme.AES256_GCM)
-            .build()
-        
-        EncryptedSharedPreferences.create(
-            context,
-            PREFS_NAME,
-            masterKey,
-            EncryptedSharedPreferences.PrefKeyEncryptionScheme.AES256_SIV,
-            EncryptedSharedPreferences.PrefValueEncryptionScheme.AES256_GCM
-        )
-    } catch (e: Exception) {
-        Log.e(TAG, "创建加密SharedPreferences失败，使用普通SharedPreferences降级处理", e)
-        context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
-            as EncryptedSharedPreferences
+    private val encryptedPrefs: SharedPreferences by lazy {
+        try {
+            val masterKey = MasterKey.Builder(context)
+                .setKeyScheme(MasterKey.KeyScheme.AES256_GCM)
+                .build()
+
+            EncryptedSharedPreferences.create(
+                context,
+                PREFS_NAME,
+                masterKey,
+                EncryptedSharedPreferences.PrefKeyEncryptionScheme.AES256_SIV,
+                EncryptedSharedPreferences.PrefValueEncryptionScheme.AES256_GCM
+            )
+        } catch (e: Exception) {
+            Log.e(TAG, "创建加密SharedPreferences失败，使用普通SharedPreferences", e)
+            context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+        }
     }
     
     /**

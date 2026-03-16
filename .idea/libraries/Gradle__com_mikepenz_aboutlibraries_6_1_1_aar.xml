@@ -1,9 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: com.mikepenz:aboutlibraries:6.1.1@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/56a2c828ef5d16a27e36d5456905c972/transformed/jetified-aboutlibraries-6.1.1/AndroidManifest.xml" />
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/56a2c828ef5d16a27e36d5456905c972/transformed/jetified-aboutlibraries-6.1.1/jars/classes.jar!/" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/56a2c828ef5d16a27e36d5456905c972/transformed/jetified-aboutlibraries-6.1.1/res" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/8d8a202c0f86a215619f8ea2bf1f3a71/transformed/jetified-aboutlibraries-6.1.1/AndroidManifest.xml" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/8d8a202c0f86a215619f8ea2bf1f3a71/transformed/jetified-aboutlibraries-6.1.1/res" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/8d8a202c0f86a215619f8ea2bf1f3a71/transformed/jetified-aboutlibraries-6.1.1/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC>
       <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/com.mikepenz/aboutlibraries/6.1.1/53f906b5adac59a92f06dcf373e47e3284367b2/aboutlibraries-6.1.1-javadoc.jar!/" />

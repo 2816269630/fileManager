@@ -1,9 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.lifecycle:lifecycle-runtime:2.6.2@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/b1b658e059775363265a97101d76cb8c/transformed/lifecycle-runtime-2.6.2/res" />
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/b1b658e059775363265a97101d76cb8c/transformed/lifecycle-runtime-2.6.2/jars/classes.jar!/" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/b1b658e059775363265a97101d76cb8c/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/af78b2c57f4d4981c726be63d7dd789c/transformed/lifecycle-runtime-2.6.2/jars/classes.jar!/" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/af78b2c57f4d4981c726be63d7dd789c/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/af78b2c57f4d4981c726be63d7dd789c/transformed/lifecycle-runtime-2.6.2/res" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

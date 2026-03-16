@@ -1,12 +1,12 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.slidingpanelayout:slidingpanelayout:1.2.0@aar" external-system-id="GRADLE">
     <ANNOTATIONS>
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/d63f6e4b5200a63180313887f3507b22/transformed/slidingpanelayout-1.2.0/annotations.zip!/" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/0225129d99e4afad5969baeffcc163e8/transformed/slidingpanelayout-1.2.0/annotations.zip!/" />
     </ANNOTATIONS>
     <CLASSES>
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/d63f6e4b5200a63180313887f3507b22/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml" />
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/d63f6e4b5200a63180313887f3507b22/transformed/slidingpanelayout-1.2.0/jars/classes.jar!/" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/d63f6e4b5200a63180313887f3507b22/transformed/slidingpanelayout-1.2.0/res" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/0225129d99e4afad5969baeffcc163e8/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/0225129d99e4afad5969baeffcc163e8/transformed/slidingpanelayout-1.2.0/jars/classes.jar!/" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/0225129d99e4afad5969baeffcc163e8/transformed/slidingpanelayout-1.2.0/res" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

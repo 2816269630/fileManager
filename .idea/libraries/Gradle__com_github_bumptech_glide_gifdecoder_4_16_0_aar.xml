@@ -1,11 +1,11 @@
 <component name="libraryTable">
   <library name="Gradle: com.github.bumptech.glide:gifdecoder:4.16.0@aar" external-system-id="GRADLE">
     <ANNOTATIONS>
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/04411da502a1a0c64f6dfb1e93900aba/transformed/jetified-gifdecoder-4.16.0/annotations.zip!/" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/389e5df0c6e2f5d177b6cc5baa3834ba/transformed/jetified-gifdecoder-4.16.0/annotations.zip!/" />
     </ANNOTATIONS>
     <CLASSES>
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/04411da502a1a0c64f6dfb1e93900aba/transformed/jetified-gifdecoder-4.16.0/jars/classes.jar!/" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/04411da502a1a0c64f6dfb1e93900aba/transformed/jetified-gifdecoder-4.16.0/AndroidManifest.xml" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/389e5df0c6e2f5d177b6cc5baa3834ba/transformed/jetified-gifdecoder-4.16.0/AndroidManifest.xml" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/389e5df0c6e2f5d177b6cc5baa3834ba/transformed/jetified-gifdecoder-4.16.0/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC>
       <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/com.github.bumptech.glide/gifdecoder/4.16.0/995cd18ac6153428afef1553d7864853b43a0abd/gifdecoder-4.16.0-javadoc.jar!/" />

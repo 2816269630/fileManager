@@ -42,6 +42,7 @@ import com.amaze.filemanager.fileoperations.exceptions.ShellNotRunningException;
 import com.amaze.filemanager.fileoperations.filesystem.OpenMode;
 import com.amaze.filemanager.filesystem.HybridFile;
 import com.amaze.filemanager.filesystem.ssh.CustomSshJConfig;
+import com.amaze.filemanager.privacy.PrivacySpaceInitializer;
 import com.amaze.filemanager.ui.fragments.preferencefragments.PreferencesConstants;
 import com.amaze.filemanager.ui.provider.UtilitiesProvider;
 import com.amaze.filemanager.utils.ScreenUtils;
@@ -108,6 +109,15 @@ public class AppConfig extends GlideApplication {
     utilsHandler = new UtilsHandler(this, utilitiesDatabase);
 
     runInBackground(Config::registerSmbURLHandler);
+
+    // 初始化隐私空间模块
+    try {
+      PrivacySpaceInitializer privacyInitializer = new PrivacySpaceInitializer(this);
+      privacyInitializer.initializeAsync();
+      log.info("隐私空间模块初始化已启动");
+    } catch (Exception e) {
+      log.error("隐私空间初始化异常", e);
+    }
 
     // disabling file exposure method check for api n+
     StrictMode.VmPolicy.Builder builder = new StrictMode.VmPolicy.Builder();

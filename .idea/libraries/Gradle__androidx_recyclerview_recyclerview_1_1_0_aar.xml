@@ -1,12 +1,12 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.recyclerview:recyclerview:1.1.0@aar" external-system-id="GRADLE">
     <ANNOTATIONS>
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/61170480690ac8ff46aa2faf9797a017/transformed/recyclerview-1.1.0/annotations.zip!/" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/1471f9b092977c50cf89fa54d86bf928/transformed/recyclerview-1.1.0/annotations.zip!/" />
     </ANNOTATIONS>
     <CLASSES>
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/61170480690ac8ff46aa2faf9797a017/transformed/recyclerview-1.1.0/jars/classes.jar!/" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/61170480690ac8ff46aa2faf9797a017/transformed/recyclerview-1.1.0/res" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/61170480690ac8ff46aa2faf9797a017/transformed/recyclerview-1.1.0/AndroidManifest.xml" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/1471f9b092977c50cf89fa54d86bf928/transformed/recyclerview-1.1.0/AndroidManifest.xml" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/1471f9b092977c50cf89fa54d86bf928/transformed/recyclerview-1.1.0/jars/classes.jar!/" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/1471f9b092977c50cf89fa54d86bf928/transformed/recyclerview-1.1.0/res" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

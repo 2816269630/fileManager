@@ -1,8 +1,8 @@
 <component name="libraryTable">
   <library name="Gradle: com.github.topjohnwu.libsu:core:3.2.1@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/077a07cab55cb01fcd669aea4f74dfcd/transformed/jetified-core-3.2.1/jars/classes.jar!/" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/077a07cab55cb01fcd669aea4f74dfcd/transformed/jetified-core-3.2.1/AndroidManifest.xml" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/3cfc9915bd6d3e1b54bdcf39ec74d65f/transformed/jetified-core-3.2.1/jars/classes.jar!/" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/3cfc9915bd6d3e1b54bdcf39ec74d65f/transformed/jetified-core-3.2.1/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

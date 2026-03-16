@@ -1,8 +1,8 @@
 <component name="libraryTable">
   <library name="Gradle: com.squareup.leakcanary:leakcanary-android-utils:2.7@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/33ba4384f799e5577a2432c00e3dbe14/transformed/jetified-leakcanary-android-utils-2.7/AndroidManifest.xml" />
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/33ba4384f799e5577a2432c00e3dbe14/transformed/jetified-leakcanary-android-utils-2.7/jars/classes.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/fc5b64a6f8f4e5fff454347236d13e0f/transformed/jetified-leakcanary-android-utils-2.7/jars/classes.jar!/" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/fc5b64a6f8f4e5fff454347236d13e0f/transformed/jetified-leakcanary-android-utils-2.7/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC>
       <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/com.squareup.leakcanary/leakcanary-android-utils/2.7/b29829aac9c69fbc3d76e726011995321264e7b9/leakcanary-android-utils-2.7-javadoc.jar!/" />

@@ -1,0 +1,19 @@
+
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="?android:attr/windowBackground">
+<com.google.android.material.appbar.AppBarLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
+<androidx.appcompat.widget.Toolbar android:id="@+id/privacy_toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" android:background="@color/primary_purple" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:titleTextColor="@android:color/white"/>
+</com.google.android.material.appbar.AppBarLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+<!--  状态栏  -->
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="12dp" android:background="?android:attr/colorBackground">
+<ProgressBar android:id="@+id/privacy_progress" android:layout_width="20dp" android:layout_height="20dp" android:layout_marginEnd="8dp" android:visibility="gone"/>
+<TextView android:id="@+id/privacy_status" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="请进行身份验证" android:textSize="14sp" android:textColor="?android:attr/textColorSecondary"/>
+<TextView android:id="@+id/privacy_file_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="12sp" android:textColor="?android:attr/textColorHint" android:visibility="gone"/>
+</LinearLayout>
+<View android:layout_width="match_parent" android:layout_height="1dp" android:background="?android:attr/listDivider"/>
+<!--  文件列表  -->
+<androidx.recyclerview.widget.RecyclerView android:id="@+id/privacy_file_list" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false" android:paddingBottom="80dp" android:visibility="gone"/>
+<!--  空状态提示  -->
+<TextView android:id="@+id/privacy_empty_view" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="请进行身份验证以访问隐私空间" android:textSize="16sp" android:textColor="?android:attr/textColorHint" android:padding="32dp" android:visibility="gone"/>
+</LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

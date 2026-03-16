@@ -20,6 +20,10 @@
 
 package com.amaze.filemanager.ui;
 
+import com.amaze.filemanager.privacy.PrivacySpaceInitializer;
+import com.amaze.filemanager.privacy.security.AuthenticationManager;
+
+
 import java.io.File;
 import java.io.IOException;
 import java.security.GeneralSecurityException;
@@ -92,6 +96,20 @@ public class ItemPopupMenu extends PopupMenu implements PopupMenu.OnMenuItemClic
     setOnMenuItemClickListener(this);
   }
 
+  private void doMoveFile(
+      com.amaze.filemanager.privacy.core.PrivacySpaceManager manager,
+      PrivacySpaceInitializer initializer) {
+    File sourceFile = new File(rowItem.desc);
+    manager.moveFileToPrivacySpaceAsync(sourceFile,
+        () -> mainActivity.runOnUiThread(() -> {
+          Toast.makeText(context, "文件已移入隐私空间", Toast.LENGTH_LONG).show();
+          mainFragment.updateList(true);
+        }),
+        error -> mainActivity.runOnUiThread(() ->
+            Toast.makeText(context, "移入失败: " + error, Toast.LENGTH_LONG).show()
+        )
+    );
+  }
   @Override
   public boolean onMenuItemClick(MenuItem item) {
     if (item.getItemId() == R.id.about) {
@@ -183,6 +201,52 @@ public class ItemPopupMenu extends PopupMenu implements PopupMenu.OnMenuItemClic
 
       FileUtils.openWith(new File(rowItem.desc), mainActivity, useNewStack);
 
+      return true;
+      } else if (item.getItemId() == R.id.move_to_privacy) {
+      final PrivacySpaceInitializer initializer = new PrivacySpaceInitializer(context);
+      final AuthenticationManager authManager = initializer.getAuthenticationManager(mainActivity);
+
+      authManager.authenticate(
+          "移入隐私空间",
+          "请验证身份后将文件移入加密容器",
+          "指纹或面部识别",
+          new AuthenticationManager.BiometricAuthCallback() {
+            @Override
+            public void onAuthenticationSucceeded() {
+              mainActivity.runOnUiThread(() ->
+                  Toast.makeText(context, "正在加密并移入隐私空间...", Toast.LENGTH_SHORT).show()
+              );
+
+              var manager = initializer.getPrivacySpaceManager();
+              if (manager == null) return;
+
+              // 先确保解锁
+              if (!manager.hasValidSession()) {
+                manager.unlockPrivacySpaceAsync("BIOMETRIC",
+                    () -> doMoveFile(manager, initializer),
+                    error -> mainActivity.runOnUiThread(() ->
+                        Toast.makeText(context, "解锁失败: " + error, Toast.LENGTH_LONG).show()
+                    )
+                );
+              } else {
+                doMoveFile(manager, initializer);
+              }
+            }
+
+            @Override
+            public void onAuthenticationFailed() {
+              mainActivity.runOnUiThread(() ->
+                  Toast.makeText(context, "认证失败", Toast.LENGTH_SHORT).show()
+              );
+            }
+
+            @Override
+            public void onAuthenticationError(int errorCode, CharSequence errString) {
+              mainActivity.runOnUiThread(() ->
+                  Toast.makeText(context, "认证错误: " + errString, Toast.LENGTH_SHORT).show()
+              );
+            }
+          });
       return true;
     } else if (item.getItemId() == R.id.encrypt) {
       final Intent encryptIntent = new Intent(context, EncryptService.class);

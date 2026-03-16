@@ -185,6 +185,11 @@
 
         </activity>
 
+        <activity
+        android:name=".ui.activities.PrivacySpaceActivity"
+        android:theme="@style/appCompatBlack"
+        android:configChanges="uiMode"
+        android:label="隐私空间" />
         <activity android:name=".ui.activities.AboutActivity"
             android:theme="@style/aboutBlack"
             android:configChanges="uiMode"

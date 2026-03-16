@@ -33,6 +33,12 @@
     <item
         android:id="@+id/rename"
         android:title="@string/rename" />
+
+    <item
+        android:id="@+id/move_to_privacy"
+        android:title="移入隐私空间"
+        android:visible="false" />
+        
     <item
         android:id="@+id/encrypt"
         android:title="@string/crypt_encrypt"

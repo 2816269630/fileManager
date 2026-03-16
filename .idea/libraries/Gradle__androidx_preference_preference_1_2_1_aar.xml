@@ -1,9 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.preference:preference:1.2.1@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/d6504423c6b80c0e28ac3322509b66e7/transformed/preference-1.2.1/AndroidManifest.xml" />
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/d6504423c6b80c0e28ac3322509b66e7/transformed/preference-1.2.1/jars/classes.jar!/" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/d6504423c6b80c0e28ac3322509b66e7/transformed/preference-1.2.1/res" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/da615d86ffff7b57af46f7c80d58ae36/transformed/preference-1.2.1/res" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/da615d86ffff7b57af46f7c80d58ae36/transformed/preference-1.2.1/AndroidManifest.xml" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/da615d86ffff7b57af46f7c80d58ae36/transformed/preference-1.2.1/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

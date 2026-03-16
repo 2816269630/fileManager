@@ -1465,6 +1465,11 @@ public class RecyclerAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolde
       }
     }
 
+    // 隐私空间选项（对非目录文件显示）
+    if (!rowItem.isDirectory && rowItem.getMode() != OpenMode.TRASH_BIN) {
+      popupMenu.getMenu().findItem(R.id.move_to_privacy).setVisible(true);
+    }
+
     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.JELLY_BEAN_MR2) {
       if (description.endsWith(CryptUtil.CRYPT_EXTENSION)
           || description.endsWith(CryptUtil.AESCRYPT_EXTENSION)) {

@@ -1,9 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.activity:activity-ktx:1.6.0@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/fc7b1bc389a1a0eab99b0002d88224cd/transformed/jetified-activity-ktx-1.6.0/jars/classes.jar!/" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/fc7b1bc389a1a0eab99b0002d88224cd/transformed/jetified-activity-ktx-1.6.0/AndroidManifest.xml" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/fc7b1bc389a1a0eab99b0002d88224cd/transformed/jetified-activity-ktx-1.6.0/res" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/dfb7369d582c9cb10cd3e41f244832ac/transformed/jetified-activity-ktx-1.6.0/res" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/dfb7369d582c9cb10cd3e41f244832ac/transformed/jetified-activity-ktx-1.6.0/AndroidManifest.xml" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/dfb7369d582c9cb10cd3e41f244832ac/transformed/jetified-activity-ktx-1.6.0/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

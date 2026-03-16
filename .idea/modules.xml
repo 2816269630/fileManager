@@ -2,11 +2,9 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/AmazeFileManager.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/AmazeFileManager.app.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/AmazeFileManager.app.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/AmazeFileManager.app.androidTest.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/AmazeFileManager.app.main.iml" filepath="$PROJECT_DIR$/.idea/modules/app/AmazeFileManager.app.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/file_operations/AmazeFileManager.file_operations.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/file_operations/AmazeFileManager.file_operations.unitTest.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/portscanner/AmazeFileManager.portscanner.iml" filepath="$PROJECT_DIR$/.idea/modules/portscanner/AmazeFileManager.portscanner.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/portscanner/AmazeFileManager.portscanner.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/portscanner/AmazeFileManager.portscanner.androidTest.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/portscanner/AmazeFileManager.portscanner.main.iml" filepath="$PROJECT_DIR$/.idea/modules/portscanner/AmazeFileManager.portscanner.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/portscanner/AmazeFileManager.portscanner.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/portscanner/AmazeFileManager.portscanner.unitTest.iml" />

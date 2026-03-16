@@ -1,8 +1,8 @@
 <component name="libraryTable">
   <library name="Gradle: org.greenrobot:eventbus:3.3.1@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/0443544d5d655db10f24e7057e6967fc/transformed/jetified-eventbus-3.3.1/jars/classes.jar!/" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/0443544d5d655db10f24e7057e6967fc/transformed/jetified-eventbus-3.3.1/AndroidManifest.xml" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/c72bd299f5fa5e8484a8bf8bf10775cf/transformed/jetified-eventbus-3.3.1/AndroidManifest.xml" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/c72bd299f5fa5e8484a8bf8bf10775cf/transformed/jetified-eventbus-3.3.1/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

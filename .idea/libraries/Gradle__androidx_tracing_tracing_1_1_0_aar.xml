@@ -1,9 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.tracing:tracing:1.1.0@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/665fccc996858bcfd877e2cc13685998/transformed/jetified-tracing-1.1.0/res" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/665fccc996858bcfd877e2cc13685998/transformed/jetified-tracing-1.1.0/AndroidManifest.xml" />
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/665fccc996858bcfd877e2cc13685998/transformed/jetified-tracing-1.1.0/jars/classes.jar!/" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/efb6d73ae8290ee3c247d452e142230d/transformed/jetified-tracing-1.1.0/res" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/efb6d73ae8290ee3c247d452e142230d/transformed/jetified-tracing-1.1.0/AndroidManifest.xml" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/efb6d73ae8290ee3c247d452e142230d/transformed/jetified-tracing-1.1.0/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

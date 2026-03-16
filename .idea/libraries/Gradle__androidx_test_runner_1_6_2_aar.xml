@@ -1,8 +1,8 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.test:runner:1.6.2@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/b4f485a2af7a9eb50e2cb09d105cb283/transformed/runner-1.6.2/AndroidManifest.xml" />
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/b4f485a2af7a9eb50e2cb09d105cb283/transformed/runner-1.6.2/jars/classes.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/4ea8ccb5beded80831a68be2538c2c70/transformed/runner-1.6.2/jars/classes.jar!/" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/4ea8ccb5beded80831a68be2538c2c70/transformed/runner-1.6.2/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

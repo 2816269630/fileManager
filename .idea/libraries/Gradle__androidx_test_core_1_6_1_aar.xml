@@ -1,9 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.test:core:1.6.1@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/eaa2f9e81a11b98009b9c91b42f5b1db/transformed/jetified-core-1.6.1/jars/classes.jar!/" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/eaa2f9e81a11b98009b9c91b42f5b1db/transformed/jetified-core-1.6.1/AndroidManifest.xml" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/eaa2f9e81a11b98009b9c91b42f5b1db/transformed/jetified-core-1.6.1/res" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/d1ef623daaae4edbfa7f2d31f2bd2683/transformed/jetified-core-1.6.1/res" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/d1ef623daaae4edbfa7f2d31f2bd2683/transformed/jetified-core-1.6.1/jars/classes.jar!/" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/d1ef623daaae4edbfa7f2d31f2bd2683/transformed/jetified-core-1.6.1/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

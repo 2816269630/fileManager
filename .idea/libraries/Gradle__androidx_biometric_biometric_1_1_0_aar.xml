@@ -1,12 +1,12 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.biometric:biometric:1.1.0@aar" external-system-id="GRADLE">
     <ANNOTATIONS>
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/c89637dcdc82b69219db8ede1d75870d/transformed/biometric-1.1.0/annotations.zip!/" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/2484ebdf388853f20b50b531d736d72b/transformed/biometric-1.1.0/annotations.zip!/" />
     </ANNOTATIONS>
     <CLASSES>
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/c89637dcdc82b69219db8ede1d75870d/transformed/biometric-1.1.0/AndroidManifest.xml" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/c89637dcdc82b69219db8ede1d75870d/transformed/biometric-1.1.0/res" />
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/c89637dcdc82b69219db8ede1d75870d/transformed/biometric-1.1.0/jars/classes.jar!/" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/2484ebdf388853f20b50b531d736d72b/transformed/biometric-1.1.0/res" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/2484ebdf388853f20b50b531d736d72b/transformed/biometric-1.1.0/AndroidManifest.xml" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/2484ebdf388853f20b50b531d736d72b/transformed/biometric-1.1.0/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

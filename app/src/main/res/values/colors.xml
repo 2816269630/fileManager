@@ -18,6 +18,7 @@
     -->
 
 <resources>
+    
     <color name="safr">#5f777777</color>
     <color name="holo_dark_background">#303030</color>
     <color name="holo_dark_action_mode">#212121</color>

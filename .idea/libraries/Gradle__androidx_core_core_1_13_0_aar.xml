@@ -1,12 +1,12 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.core:core:1.13.0@aar" external-system-id="GRADLE">
     <ANNOTATIONS>
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/e03c0aa316675c75d571c8e849cab0b3/transformed/core-1.13.0/annotations.zip!/" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/59ba70e08f6e824273c6daeb62f3b09c/transformed/core-1.13.0/annotations.zip!/" />
     </ANNOTATIONS>
     <CLASSES>
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/e03c0aa316675c75d571c8e849cab0b3/transformed/core-1.13.0/res" />
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/e03c0aa316675c75d571c8e849cab0b3/transformed/core-1.13.0/jars/classes.jar!/" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/e03c0aa316675c75d571c8e849cab0b3/transformed/core-1.13.0/AndroidManifest.xml" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/59ba70e08f6e824273c6daeb62f3b09c/transformed/core-1.13.0/AndroidManifest.xml" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/59ba70e08f6e824273c6daeb62f3b09c/transformed/core-1.13.0/jars/classes.jar!/" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/59ba70e08f6e824273c6daeb62f3b09c/transformed/core-1.13.0/res" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

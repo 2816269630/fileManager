@@ -1,12 +1,12 @@
 <component name="libraryTable">
   <library name="Gradle: com.afollestad.material-dialogs:commons:0.9.6.0@aar" external-system-id="GRADLE">
     <ANNOTATIONS>
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/83878e02a2b00c216d7fd7767322c6d0/transformed/jetified-commons-0.9.6.0/annotations.zip!/" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/6d5a6a69a227c7120726d07d8a6ae94d/transformed/jetified-commons-0.9.6.0/annotations.zip!/" />
     </ANNOTATIONS>
     <CLASSES>
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/83878e02a2b00c216d7fd7767322c6d0/transformed/jetified-commons-0.9.6.0/jars/classes.jar!/" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/83878e02a2b00c216d7fd7767322c6d0/transformed/jetified-commons-0.9.6.0/AndroidManifest.xml" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/83878e02a2b00c216d7fd7767322c6d0/transformed/jetified-commons-0.9.6.0/res" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/6d5a6a69a227c7120726d07d8a6ae94d/transformed/jetified-commons-0.9.6.0/jars/classes.jar!/" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/6d5a6a69a227c7120726d07d8a6ae94d/transformed/jetified-commons-0.9.6.0/AndroidManifest.xml" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/6d5a6a69a227c7120726d07d8a6ae94d/transformed/jetified-commons-0.9.6.0/res" />
     </CLASSES>
     <JAVADOC>
       <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/modules-2/files-2.1/com.afollestad.material-dialogs/commons/0.9.6.0/3af26915cdaba8a89c4772e8e2afea887817e6ff/commons-0.9.6.0-javadoc.jar!/" />

@@ -1,6 +1,6 @@
 [versions]
 compileSdk = "34"
-minSdk = "21"
+minSdk = "23"
 targetSdk = "34"
 kotlin = "1.9.25"
 ndk = "28.2.13676358"
@@ -133,6 +133,7 @@ logback-android = { module = "com.github.tony19:logback-android", version.ref = 
 logback-classic = { module = "ch.qos.logback:logback-classic", version.ref = "logbackClassic" }
 
 room-runtime = { module = "androidx.room:room-runtime", version.ref = "room" }
+room-ktx = { module = "androidx.room:room-ktx", version.ref = "room" }
 room-rxjava2 = { module = "androidx.room:room-rxjava2", version.ref = "room" }
 room-compiler = { module = "androidx.room:room-compiler", version.ref = "room" }
 room-migration = { module = "androidx.room:room-migration", version.ref = "room" }

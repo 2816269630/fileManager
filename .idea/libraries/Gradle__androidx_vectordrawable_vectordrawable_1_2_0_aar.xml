@@ -1,9 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.vectordrawable:vectordrawable:1.2.0@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/1df5eb78547790bcbd352971c521e465/transformed/vectordrawable-1.2.0/AndroidManifest.xml" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/1df5eb78547790bcbd352971c521e465/transformed/vectordrawable-1.2.0/res" />
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/1df5eb78547790bcbd352971c521e465/transformed/vectordrawable-1.2.0/jars/classes.jar!/" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/7e490195d54843c51798cca3af3f30f7/transformed/vectordrawable-1.2.0/res" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/7e490195d54843c51798cca3af3f30f7/transformed/vectordrawable-1.2.0/jars/classes.jar!/" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/7e490195d54843c51798cca3af3f30f7/transformed/vectordrawable-1.2.0/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

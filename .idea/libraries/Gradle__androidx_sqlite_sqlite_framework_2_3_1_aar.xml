@@ -1,9 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.sqlite:sqlite-framework:2.3.1@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/c52cbe4a3432c16bd61788ac42334336/transformed/sqlite-framework-2.3.1/res" />
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/c52cbe4a3432c16bd61788ac42334336/transformed/sqlite-framework-2.3.1/jars/classes.jar!/" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/c52cbe4a3432c16bd61788ac42334336/transformed/sqlite-framework-2.3.1/AndroidManifest.xml" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/f26af56b63b0e73250b4cd50dda8d80c/transformed/sqlite-framework-2.3.1/res" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/f26af56b63b0e73250b4cd50dda8d80c/transformed/sqlite-framework-2.3.1/jars/classes.jar!/" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/f26af56b63b0e73250b4cd50dda8d80c/transformed/sqlite-framework-2.3.1/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

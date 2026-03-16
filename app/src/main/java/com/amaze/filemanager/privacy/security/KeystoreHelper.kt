@@ -155,12 +155,6 @@ class KeystoreHelper(private val context: Context) {
             
             val cipher = Cipher.getInstance("$KEY_ALGORITHM/$BLOCK_MODE/$ENCRYPTION_PADDING")
             
-            // 使用GCMParameterSpec进行初始化（对于GCM模式）
-            val gcmParameterSpec = android.security.keystore.KeyGenParameterSpec.Builder(
-                keyAlias,
-                KeyProperties.PURPOSE_DECRYPT
-            ).build()
-            
             // 对于GCM模式的解密，需要正确的参数规格
             try {
                 val gcmSpec = javax.crypto.spec.GCMParameterSpec(128, iv)

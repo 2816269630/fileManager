@@ -1,9 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.core:core-ktx:1.9.0@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/6655ea5ea5647091ff4fc1cbd905af71/transformed/jetified-core-ktx-1.9.0/res" />
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/6655ea5ea5647091ff4fc1cbd905af71/transformed/jetified-core-ktx-1.9.0/jars/classes.jar!/" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/6655ea5ea5647091ff4fc1cbd905af71/transformed/jetified-core-ktx-1.9.0/AndroidManifest.xml" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/a6fa95762b4c776fbfd78924dc6bdfa3/transformed/jetified-core-ktx-1.9.0/AndroidManifest.xml" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/a6fa95762b4c776fbfd78924dc6bdfa3/transformed/jetified-core-ktx-1.9.0/res" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/a6fa95762b4c776fbfd78924dc6bdfa3/transformed/jetified-core-ktx-1.9.0/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

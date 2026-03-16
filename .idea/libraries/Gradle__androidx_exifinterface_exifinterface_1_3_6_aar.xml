@@ -1,11 +1,11 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.exifinterface:exifinterface:1.3.6@aar" external-system-id="GRADLE">
     <ANNOTATIONS>
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/be3a493ba5f2af7fbaa57f80ff4b6367/transformed/exifinterface-1.3.6/annotations.zip!/" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/f95e76c9be8f90f42bfc5f15f3fff66c/transformed/exifinterface-1.3.6/annotations.zip!/" />
     </ANNOTATIONS>
     <CLASSES>
-      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/be3a493ba5f2af7fbaa57f80ff4b6367/transformed/exifinterface-1.3.6/jars/classes.jar!/" />
-      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/be3a493ba5f2af7fbaa57f80ff4b6367/transformed/exifinterface-1.3.6/AndroidManifest.xml" />
+      <root url="jar://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/f95e76c9be8f90f42bfc5f15f3fff66c/transformed/exifinterface-1.3.6/jars/classes.jar!/" />
+      <root url="file://$PROJECT_DIR$/../../../dev/Android/gradle/caches/transforms-4/f95e76c9be8f90f42bfc5f15f3fff66c/transformed/exifinterface-1.3.6/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>
